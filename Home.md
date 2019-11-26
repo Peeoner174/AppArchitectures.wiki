@@ -13,6 +13,25 @@ Controller - Координирует взаимодействие View межд
 
 / Базисную логику coordinator`a можно описать:
 
+
+
+
+
+
+
+
+
+
+
+MVC
+Основные проблемы MVC
+-Large MVC
+-View states and how to do with them
+-Observation
+ 
+
+
+
 protocol CoordinatorProtocol {
     
     // Разворачивание координатора
